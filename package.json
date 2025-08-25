@@ -1,0 +1,35 @@
+{
+  "name": "generator-nestjs-boilerplate",
+  "version": "1.0.0",
+  "description": "A Yeoman generator for customizable NestJS boilerplate projects",
+  "main": "generators/app/index.js",
+  "keywords": [
+    "yeoman-generator",
+    "nestjs",
+    "boilerplate",
+    "typescript",
+    "node",
+    "scaffold"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/generator-nestjs-boilerplate"
+  },
+  "files": [
+    "generators"
+  ],
+  "dependencies": {
+    "yeoman-generator": "^5.7.0",
+    "chalk": "^4.1.2",
+    "yosay": "^2.0.2"
+  },
+  "devDependencies": {
+    "yeoman-test": "^7.4.0",
+    "yeoman-assert": "^3.1.1"
+  },
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0"
+  }
+}
